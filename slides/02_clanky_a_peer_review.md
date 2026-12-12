@@ -6,6 +6,7 @@ paginate: true
 math: katex
 ---
 
+
 <!-- _class: lead -->
 
 # Články a peer review
@@ -22,7 +23,9 @@ Deset jednoduchých pravidel, jak článek postavit.
 
 Nejdůležitější: **jeden článek = jedno sdělení.** Vše ostatní je podpora.
 
-<span class="cite">Mensh B., Kording K.: Ten simple rules for structuring papers. PLoS Comput Biol 13(9): e1005619 (2017).</span>
+![bg right:42% fit](img/02_clanky_a_peer_review/s02_mensh_kording_ccby.webp)
+
+<span class="cite">Mensh B., Kording K.: Ten simple rules for structuring papers. PLoS Comput Biol 13(9): e1005619 (2017, CC BY 4.0).</span>
 
 ---
 
@@ -32,6 +35,8 @@ Formátování → Odeslání → Editor → Recenzenti → Revize → Přijetí
 
 Každý krok může skončit odmítnutím. Editor odmítá nejčastěji hned — proto
 rozhoduje abstrakt.
+
+![bg right:42% h:560](img/02_clanky_a_peer_review/s03_cesta_clanku.png)
 
 ---
 
@@ -45,6 +50,8 @@ rozhoduje abstrakt.
 | Rejection | Buď jinam, nebo rebuttal |
 
 **Vždy odpovídejte bod po bodu na všechny připomínky.**
+
+![bg right:42% fit](img/02_clanky_a_peer_review/s04_rozhodnuti_editora.png)
 
 ---
 
@@ -64,6 +71,8 @@ rozhoduje abstrakt.
 3. **Dost citovaných článků** ve vašem podoboru
 4. **Kvalita a rychlost recenzí** — zeptejte se kolegů
 
+![bg right:42% fit](img/02_clanky_a_peer_review/s06_vyber_casopisu.png)
+
 ---
 
 ## Impakt faktor neříká nic o vašem článku
@@ -71,7 +80,9 @@ rozhoduje abstrakt.
 Rozdělení citací uvnitř jednoho časopisu je extrémně nesymetrické.
 Medián bývá výrazně pod deklarovaným IF.
 
-<span class="cite">Larivière V. a kol.: A simple proposal for the publication of journal citation distributions. doi:10.1101/062109 (2016).</span>
+![h:340](img/02_clanky_a_peer_review/s07_if_rozdeleni.png)
+
+<span class="cite">Larivière V. a kol.: A simple proposal for the publication of journal citation distributions. doi:10.1101/062109 (2016, CC BY 4.0).</span>
 
 ---
 
@@ -87,6 +98,8 @@ Medián bývá výrazně pod deklarovaným IF.
 | 100–999 | 1 milion |
 | 1000+ | 14 tisíc |
 
+![bg right:45% h:560](img/02_clanky_a_peer_review/s08_rozdeleni_citaci.png)
+
 ---
 
 ## Alternativní metriky
@@ -95,6 +108,8 @@ Altmetrics sledují ohlas mimo citace: média, sociální sítě, politické dok
 Wikipedie.
 
 Užitečné pro popularizační dopad. Neříkají nic o kvalitě.
+
+![bg right:42% h:560](img/02_clanky_a_peer_review/s09_altmetriky.png)
 
 ---
 
@@ -118,6 +133,8 @@ nebo větu.
 
 Teprve pak úvod, výsledky, diskuze. Metodika jen když chcete něco podobného
 udělat.
+
+![bg right:42% fit](img/02_clanky_a_peer_review/s11_poradi_cteni.png)
 
 ---
 

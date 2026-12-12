@@ -6,6 +6,7 @@ paginate: true
 math: katex
 ---
 
+
 <!-- _class: lead -->
 
 # Data
@@ -46,6 +47,8 @@ Autor nesmí pomoct ani slovem.
 
 FAIR neznamená otevřená. Data mohou být uzavřená a přitom FAIR.
 
+![bg right:42% fit](img/04_data_a_FAIR/s04_fair_principy.png)
+
 <span class="cite">Wilkinson M. a kol.: The FAIR Guiding Principles. Scientific Data 3:160018 (2016).</span>
 
 ---
@@ -59,6 +62,8 @@ Jeden textový soubor ve složce. Co v něm být musí:
 - Kdo je pořídil a koho se ptát
 - Jak se jmenují sloupce a co znamenají zkratky
 
+![bg right:42% fit](img/04_data_a_FAIR/s05_readme_struktura.png)
+
 ---
 
 ## Formáty a názvy souborů
@@ -67,6 +72,8 @@ Jeden textový soubor ve složce. Co v něm být musí:
 
 **Názvy.** Datum vepředu ve tvaru RRRR-MM-DD, bez mezer a diakritiky.
 Žádné „final2_opravene_NOVE.xlsx".
+
+![bg right:42% fit](img/04_data_a_FAIR/s06_formaty_nazvy.png)
 
 ---
 
@@ -78,6 +85,8 @@ Jeden textový soubor ve složce. Co v něm být musí:
 
 Repozitáře: Zenodo, OSF, oborové repozitáře vašeho podoboru.
 
+![bg right:42% fit](img/04_data_a_FAIR/s07_identifikatory_pid.png)
+
 ---
 
 ## Licence
@@ -86,6 +95,8 @@ Creative Commons u dat a textů, otevřené licence u kódu.
 
 **CC BY** stačí pro většinu případů. Bez licence si nikdo netroufne data
 použít — a to je přesně opak toho, co chcete.
+
+![bg right:45% h:560](img/04_data_a_FAIR/s08_licence_spektrum.png)
 
 ---
 
@@ -99,6 +110,8 @@ použít — a to je přesně opak toho, co chcete.
 
 Pak si plány vyměňte a hledejte v tom cizím díru.
 
+![bg right:42% fit](img/04_data_a_FAIR/s09_sdileni_dat_spektrum.png)
+
 ---
 
 ## Zálohy: pravidlo 3-2-1
@@ -106,6 +119,8 @@ Pak si plány vyměňte a hledejte v tom cizím díru.
 **Tři** kopie dat, na **dvou** různých médiích, **jedna** mimo budovu.
 
 Záloha, kterou jste nikdy nezkusil obnovit, není záloha.
+
+![bg right:45% h:560](img/04_data_a_FAIR/s10_zalohy_321.png)
 
 ---
 

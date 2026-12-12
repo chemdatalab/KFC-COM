@@ -6,6 +6,7 @@ paginate: true
 math: katex
 ---
 
+
 <!-- _class: lead -->
 
 # Jak psát článek
@@ -23,6 +24,8 @@ Který říká pravdu?
 
 Hlasujte kartičkou a zdůvodněte to.
 
+![bg right:42% h:560](img/03_jak_psat_a_grafika/s02_tri_grafy_stejna_data.png)
+
 ---
 
 ## Jak udělat článek účinný
@@ -31,6 +34,8 @@ Hlasujte kartičkou a zdůvodněte to.
 - Název, abstrakt a obrázky nesou 90 % dopadu
 - Každý obrázek musí fungovat sám, bez textu
 - Diskuze vychází z výsledků, ne z přání
+
+![bg right:42% fit](img/03_jak_psat_a_grafika/s03_ucinny_clanek.png)
 
 <span class="cite">Kamat P., Schatz G. C.: J. Phys. Chem. Lett. 4, 1578–1581 (2013).</span>
 
@@ -45,6 +50,8 @@ a akronymům známým jen ve vaší skupině.
 
 Dobrý název je věta s výsledkem, ne nálepka tématu.
 
+![bg right:42% fit](img/03_jak_psat_a_grafika/s04_nazev_kiss.png)
+
 ---
 
 ## Typ dat určuje typ grafu
@@ -58,6 +65,8 @@ Dobrý název je věta s výsledkem, ne nálepka tématu.
 
 Koláč umí jediné: jeden podíl proti celku.
 
+![bg right:42% h:560](img/03_jak_psat_a_grafika/s05_typy_grafu.png)
+
 ---
 
 ## Osy, jednotky, fit
@@ -67,6 +76,8 @@ Koláč umí jediné: jeden podíl proti celku.
 - Proložení ukažte i s daty, ne místo nich
 - Stejný rozsah os u grafů, které se mají porovnávat
 
+![bg right:42% h:560](img/03_jak_psat_a_grafika/s06_osy_jednotky_fit.png)
+
 ---
 
 ## Jak lhát grafikou I–II
@@ -74,6 +85,8 @@ Koláč umí jediné: jeden podíl proti celku.
 **I — špatný formát.** 3D, stíny, perspektiva. Oko špatně porovnává objemy.
 
 **II — skrývání na očích.** Data jsou tam, ale v měřítku, kde nejsou vidět.
+
+![bg right:42% fit](img/03_jak_psat_a_grafika/s07_lhat_grafikou_1_2.png)
 
 ---
 
@@ -83,6 +96,8 @@ Korelace není příčina. A často ani korelace není to, co vidíte.
 
 Stejné statistiky mohou mít úplně jiná data — proto se vždy dívejte na body,
 ne jen na čísla.
+
+![bg right:42% fit](img/03_jak_psat_a_grafika/s08_anscombe_kvartet.png)
 
 <span class="cite">Matejka J., Fitzmaurice G.: Same Stats, Different Graphs. tylervigen.com/spurious-correlations</span>
 
@@ -94,6 +109,8 @@ ne jen na čísla.
 
 **V — rozsah osy.** Zkrácená osa udělá z jednoho procenta propast.
 
+![bg right:42% fit](img/03_jak_psat_a_grafika/s09_lhat_grafikou_4_5.png)
+
 ---
 
 ## Nejčastější chyby: sazba
@@ -102,6 +119,8 @@ ne jen na čísla.
 - Odstavce dělené odsazením **i** prázdným řádkem zároveň
 - Chybějící úvodní věta abstraktu
 - Tok odstavce od specifického k obecnému místo naopak
+
+![bg right:42% fit](img/03_jak_psat_a_grafika/s10_sazba_chyby.png)
 
 ---
 
@@ -112,6 +131,8 @@ ne jen na čísla.
 - Nejednotný formát citací — snadno kontrolovatelné, snadný cíl
 - Málo citací primární literatury
 
+![bg right:42% fit](img/03_jak_psat_a_grafika/s11_autori_citace.png)
+
 ---
 
 ## Nejčastější chyby: grafy a diskuze
@@ -121,6 +142,8 @@ ne jen na čísla.
 - Nediskutované výsledky — chybí srovnání s literaturou
 - Nebo naopak diskuze ukecaná a bez závěru
 
+![bg right:42% fit](img/03_jak_psat_a_grafika/s12_srovnani_os_a_popisky.png)
+
 ---
 
 ## Jak psát nudně (a proč to nedělat)
@@ -129,6 +152,8 @@ ne jen na čísla.
 2. Vyhněte se originalitě a osobnosti
 3. Pište dlouhé a složité věty
 4. Odstraňte většinu odkazů na skutečnost
+
+![bg right:42% fit](img/03_jak_psat_a_grafika/s13_nudny_vs_jasny_text.png)
 
 <span class="cite">Sand-Jensen K.: How to write consistently boring scientific literature. Oikos 116, 723–727 (2007).</span>
 
@@ -143,6 +168,8 @@ Dvacet minut, ve dvojici, **tužkou na papír**.
 3. Napište tři věty: co jsem změnil, proč, co tím čtenář získá
 
 Software by sežral celý čas.
+
+![bg right:42% fit](img/03_jak_psat_a_grafika/s14_makeover_panelu.png)
 
 ---
 

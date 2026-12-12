@@ -6,6 +6,7 @@ paginate: true
 math: katex
 ---
 
+
 <!-- _class: lead -->
 
 # Přednášky
@@ -33,6 +34,8 @@ Stejná práce, tři různé přednášky:
 
 Mění se všechno kromě výsledků.
 
+![bg right:42% fit](img/05_prednasky/s03_tri_publika.png)
+
 ---
 
 ## Rozpis slidů na deset minut
@@ -49,6 +52,8 @@ Mění se všechno kromě výsledků.
 
 Zhruba jeden slide za minutu.
 
+![bg right:42% fit](img/05_prednasky/s04_casova_osa_prednasky.png)
+
 ---
 
 ## Pět věcí, které rozhodují
@@ -59,6 +64,8 @@ Zhruba jeden slide za minutu.
 4. Pauza po důležité větě dělá víc než důraz
 5. Čas je tvrdé omezení, ne doporučení
 
+![bg right:42% fit](img/05_prednasky/s05_vizualni_hierarchie.png)
+
 ---
 
 ## Motivace patří dopředu
@@ -67,6 +74,8 @@ Nejčastější chyba studentských přednášek: patnáct slidů metodiky
 a teprve pak, proč se to dělalo.
 
 Posluchač, který neví proč, přestane poslouchat u třetího slidu.
+
+![bg right:45% h:560](img/05_prednasky/s06_krivka_pozornosti.png)
 
 ---
 
@@ -77,6 +86,8 @@ Posluchač, který neví proč, přestane poslouchat u třetího slidu.
 - Ruce nechte pracovat, ale ne u obličeje
 - Stůjte. Když můžete, odstupte od pultu
 
+![bg right:45% h:560](img/05_prednasky/s07_rec_tela.png)
+
 ---
 
 ## Jak odpovědět na otázku
@@ -84,6 +95,8 @@ Posluchač, který neví proč, přestane poslouchat u třetího slidu.
 **Poděkovat → zopakovat otázku → odpovědět → ověřit.**
 
 Zopakování vám koupí tři vteřiny na rozmyšlenou a sál otázku konečně slyší.
+
+![bg right:45% h:560](img/05_prednasky/s08_cyklus_odpovedi.png)
 
 ---
 
@@ -114,6 +127,8 @@ Tři vylosovaní mluvčí. Tazatelé dostanou roli na lístku:
 přátelský kolega · skeptik · člověk z jiného oboru · praktik · nepozorný posluchač
 
 Zbytek sálu zapisuje, kdy mluvčí řekl víc, než data unesou.
+
+![bg right:42% fit](img/05_prednasky/s11_role_tazatelu.png)
 
 ---
 

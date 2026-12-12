@@ -78,6 +78,8 @@ Je to to, co si posluchač odnese.
 
 Rozdíl mezi tím dvojím je moje práce, ne jeho.
 
+![bg right:45% h:560](img/01_typy_vedecke_komunikace/s06_co_se_prenasi.png)
+
 ---
 
 ## Typy vědecké komunikace
@@ -125,7 +127,7 @@ Ochrana duševního vlastnictví.
 
 **Učebnice, skripta a monografie:** systematické shrnutí tématu pro studenty či obor s delší platností než jednotlivý článek.
 
-![bg right:42% fit](img/01_typy_vedecke_komunikace/s10_img04.webp)
+![bg right:42% h:560](img/01_typy_vedecke_komunikace/s10_img04.webp)
 
 <span class="cite">Vpravo ukázka učebnice: K. Berka, V. Bazgier, UPOL 2015 (OP VK).</span>
 
@@ -145,7 +147,7 @@ table th, table td { padding: 11px 14px; }
 | Diskuze po přednášce | Grafika prodává |
 | Zvané přednášky | Méně textu, víc obrázků |
 
-![bg right:44% fit](img/01_typy_vedecke_komunikace/s11_poster_elixir_f1000.webp)
+![bg right:44% h:560](img/01_typy_vedecke_komunikace/s11_poster_elixir_f1000.webp)
 
 <span class="cite">Ukázka posteru (CC BY 4.0): K. Berka a kol., F1000Research 2025, 14(ELIXIR):262.</span>
 
@@ -157,7 +159,7 @@ table th, table td { padding: 11px 14px; }
 - **Oborové:** chemické struktury, vlastnosti látek, sekvence, 3D struktury proteinů a bioaktivity léčiv
 - **Naše (ELIXIR CZ):** interakce látek s biologickými membránami a 3D kanály či tunely uvnitř proteinů
 
-![bg right:45% fit](img/01_typy_vedecke_komunikace/s12_databaze_mapa.png)
+![bg right:45% h:560](img/01_typy_vedecke_komunikace/s12_databaze_mapa.png)
 
 ---
 
@@ -169,7 +171,7 @@ table th, table td { padding: 11px 14px; }
 
 Nejde o marketing. Jde o to, aby vaši práci našel ten, kdo ji potřebuje.
 
-![bg right:45% fit](img/01_typy_vedecke_komunikace/s13_socialni_site.png)
+![bg right:45% h:560](img/01_typy_vedecke_komunikace/s13_socialni_site.png)
 
 ---
 

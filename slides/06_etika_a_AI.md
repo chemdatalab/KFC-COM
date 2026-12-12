@@ -6,6 +6,7 @@ paginate: true
 math: katex
 ---
 
+
 <!-- _class: lead -->
 
 # Etika publikování a AI ve vědě
@@ -36,6 +37,8 @@ odpovědné vedení · společenská odpovědnost
 
 Rozdíl mezi druhým a třetím je jen v míře. Důsledek je stejný.
 
+![bg right:45% h:560](img/06_etika_a_AI/s03_ffp_a_qrp.png)
+
 ---
 
 ## Krize reprodukovatelnosti
@@ -45,7 +48,9 @@ ze kterých vznikl.
 
 Proto laboratorní deník, proto verzování, proto repozitáře.
 
-<span class="cite">Miyakawa T.: No raw data, no science. Molecular Brain 13(24), 2020.</span>
+![bg right:42% fit](img/06_etika_a_AI/s04_miyakawa_raw_data.png)
+
+<span class="cite">Miyakawa T.: No raw data, no science. Molecular Brain 13(24), 2020 (CC BY 4.0).</span>
 
 ---
 
@@ -66,6 +71,8 @@ Gel, ze kterého zmizela jedna dráha. Buňky z různých snímků v jednom poli
 Kontrola je dnes automatická a zpětná. Publikace z roku 2005 se prověřují
 v roce 2026.
 
+![bg right:42% fit](img/06_etika_a_AI/s06_manipulace_gelu.png)
+
 <span class="cite">Příklady a diskuze: pubpeer.com</span>
 
 ---
@@ -77,6 +84,8 @@ v roce 2026.
 - Změna velikosti jen v obou osách stejně
 - Spojené části gelu musí mít viditelnou hranici
 
+![bg right:42% fit](img/06_etika_a_AI/s07_pravidla_uprav_obrazku.png)
+
 ---
 
 ## Predátorské časopisy
@@ -85,6 +94,8 @@ v roce 2026.
 s falešnou afiliací a webem, publikace ve vlastních časopisech.
 
 Parazituje na myšlence open access a poškozuje ji.
+
+![bg right:42% fit](img/06_etika_a_AI/s08_predatorske_znaky.png)
 
 <span class="cite">antipredator.vedazije.cz</span>
 
@@ -99,6 +110,8 @@ Parazituje na myšlence open access a poškozuje ji.
 3. Odpovědnost za celou práci
 
 **CRediT** umožňuje uvést přispěvatele, aniž se stanou autory.
+
+![bg right:45% h:560](img/06_etika_a_AI/s09_autorstvi_icmje_credit.png)
 
 ---
 
@@ -132,6 +145,8 @@ Seřaďte a určete, kde vede čára. Pak porovnejte s politikou jednoho časopi
 - Modely nesou zaujatost svých trénovacích dat
 - Spotřeba energie je řádově vyšší než u klasického vyhledávání
 
+![bg right:42% fit](img/06_etika_a_AI/s12_jak_funguje_llm.png)
+
 ---
 
 ## Odpovědné použití AI
@@ -141,6 +156,8 @@ Seřaďte a určete, kde vede čára. Pak porovnejte s politikou jednoho časopi
 - Odpovědnost — za text ručíte vy, ne nástroj
 - Ochrana dat — nevkládejte nepublikovaná data ani osobní údaje
 
+![bg right:42% fit](img/06_etika_a_AI/s13_odpovedne_ai_semafor.png)
+
 ---
 
 ## Na závěr
@@ -148,6 +165,6 @@ Seřaďte a určete, kde vede čára. Pak porovnejte s politikou jednoho časopi
 Etika není seznam zákazů. Je to schopnost vysvětlit,
 proč jste udělal to, co jste udělal.
 
-**Do příště:** vyfoťte si poster, který vás na konferenci zaujal.
+**Do příště:** vyfoťte si poster, který vás na konferenci zaujal, a vyzkoušejte si etická dilemata ve hře [Academic Misconduct Dilemmas](https://karelberka.github.io/academic-misconduct-dilemmas/).
 
 <span class="cite">Podklady připraveny s pomocí AI asistenta Claude (Anthropic); obsah ověřil a upravil vyučující.</span>

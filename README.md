@@ -1,7 +1,7 @@
 # KFC/COM Vědecká komunikace
 
 Katedra fyzikální chemie, Přírodovědecká fakulta UP v Olomouci · Chemical Data Lab  
-Garant: doc. RNDr. Karel Berka, Ph.D.
+Garant: prof. RNDr. Karel Berka, Ph.D.
 
 ## Cílová skupina a rozsah
 
@@ -44,7 +44,18 @@ odevzdání — čím dřív odevzdáte, tím nižší hranice.
 | 7 | Postery, patenty a diplomová práce | [Prezentace 07](slides/07_postery_patenty_dp.md) |
 | 8–12 | Studentské prezentace a oponentury | — |
 
-Pracovní listy pro cvičení v hodinách: [Pracovní listy](labs/pracovni_listy.md).
+## Cvičení, šablony a materiály ke stažení
+
+- [Pracovní listy k cvičením v hodinách](labs/pracovni_listy.md)
+- [Hodnoticí formuláře (Formulář A–D)](labs/hodnotici_formulare.md)
+- [Šablona článku ve dvou sloupcích (.docx)](labs/KFC-COM-paper-submission-format-double-column.docx)
+- [Sada špatných grafů k makeoveru (.pdf)](labs/COM-k_tisku_spatne_grafy.pdf)
+- [Cvičný anonymizovaný manuskript pro hraný peer review (.pdf)](labs/manuscript_training_anonymized.pdf)
+- [Ukázka oponentského posudku (.docx)](labs/Ukazka_oponentsky_posudek.docx)
+
+## Interaktivní nástroje
+
+- [Academic Misconduct Dilemmas — interaktivní hra k publikační etice](https://karelberka.github.io/academic-misconduct-dilemmas/)
 
 ## Výstupy učení
 

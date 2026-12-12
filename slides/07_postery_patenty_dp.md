@@ -6,6 +6,7 @@ paginate: true
 math: katex
 ---
 
+
 <!-- _class: lead -->
 
 # Postery, patenty, diplomová práce
@@ -22,6 +23,8 @@ Pět posterů, každý čtyři vteřiny.
 
 Pak vám položím jednu otázku: o čem byly?
 
+![bg right:42% fit](img/07_postery_patenty_dp/s02_zarovnani_posteru.png)
+
 ---
 
 ## Poster není článek na stěně
@@ -30,6 +33,8 @@ Pak vám položím jednu otázku: o čem byly?
 - Umožňuje rozhovor jeden na jednoho, proto tam stojíte
 - Grafika prodává, text odrazuje
 - Anglicky, barevně
+
+![bg right:42% fit](img/07_postery_patenty_dp/s03_poster_rozvrzeni.png)
 
 ---
 
@@ -54,6 +59,8 @@ Ale „Měď selhává na hranicích zrn, ne uvnitř“
 
 Titulek je jediná věc, kterou si přečtou všichni, kdo jdou kolem.
 
+![bg right:42% fit](img/07_postery_patenty_dp/s05_titulek_posteru.png)
+
 ---
 
 ## Cvičení: skica na A3
@@ -73,6 +80,8 @@ Patent je **právo vyloučit ostatní** z užívání vynálezu.
 - Platnost 20 let od podání, s udržovacími poplatky
 - Rozhoduje **nárok**, ne popis
 
+![bg right:42% fit](img/07_postery_patenty_dp/s07_anatomie_patentu.png)
+
 ---
 
 ## Co je patentovatelné
@@ -86,6 +95,8 @@ Patent je **právo vyloučit ostatní** z užívání vynálezu.
 Nepatentovatelné: objevy, teorie, matematické metody, diagnostické a léčebné
 postupy, nemorální vynálezy.
 
+![bg right:42% fit](img/07_postery_patenty_dp/s08_tri_podminky_patentu.png)
+
 ---
 
 ## Nejdůležitější věta hodiny
@@ -96,6 +107,8 @@ postupy, nemorální vynálezy.
 
 Přihláška jde první. Publikace až potom.
 
+![bg right:45% h:560](img/07_postery_patenty_dp/s09_novost_a_zverejneni.png)
+
 ---
 
 ## Vynálezce není autor
@@ -104,6 +117,8 @@ Autorství článku a vynálezectví jsou dvě různé věci.
 
 Vynálezce je ten, kdo přinesl původní myšlenku, která vedla k řešení.
 Ten, kdo jen provedl měření podle zadání, vynálezce není.
+
+![bg right:42% fit](img/07_postery_patenty_dp/s10_vynalezce_vs_autor.png)
 
 <span class="cite">Registry: register.epo.org · patentscope.wipo.int · upv.cz</span>
 
@@ -128,6 +143,8 @@ motivace, literatura, metody, výsledky, diskuze, závěr.
 
 Kdo umí napsat článek na čtyři strany, umí napsat diplomku.
 Opačně to neplatí.
+
+![bg right:45% h:560](img/07_postery_patenty_dp/s12_clanek_vs_dp.png)
 
 ---
 
